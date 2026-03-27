@@ -1,0 +1,34 @@
+/*
+
+# Whitelist only the following for sharing:
+!.gitignore
+!README.md
+!LICENSE
+!src/
+!notebooks/
+!data/
+!data/processed/
+!data/processed/**
+!Manuscript.tex
+!references.bib
+
+# Optionally, keep only specific notebook or script files:
+# !notebooks/eda.py
+# !src/callaway_santanna_att.py
+
+# Still ignore unwanted files in included folders:
+src/__pycache__/
+src/*.pyc
+notebooks/__pycache__/
+notebooks/*.pyc
+data/raw/
+data/admin/
+data/processed/*.csv
+
+# Allow sharing of .png and .csv files in reports/
+!reports/*.png
+!reports/*.csv
+
+# Allow sharing of specific processed data file
+!data/processed/sez_ring_grid_year_panel.csv
+
